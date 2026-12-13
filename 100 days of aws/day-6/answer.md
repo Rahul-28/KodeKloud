@@ -1,1 +1,1 @@
-created the volume in UI
+created the EC2 instance in UI
