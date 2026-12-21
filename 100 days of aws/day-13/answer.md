@@ -1,0 +1,1 @@
+AMI datacenter-ec2-ami was created based on Ec2 instance datacenter-ec2 in UI
