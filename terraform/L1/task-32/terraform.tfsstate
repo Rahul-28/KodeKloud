@@ -1,0 +1,45 @@
+{
+  "version": 4,
+  "terraform_version": "1.11.0",
+  "serial": 1,
+  "lineage": "b16dc6a1-4448-6e90-23a4-9968b02a0515",
+  "outputs": {},
+  "resources": [
+    {
+      "mode": "managed",
+      "type": "aws_iam_role",
+      "name": "role",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "arn": "arn:aws:iam::000000000000:role/iamrole_james",
+            "assume_role_policy": "{\"Statement\":[{\"Action\":\"sts:AssumeRole\",\"Effect\":\"Allow\",\"Principal\":{\"Service\":\"ec2.amazonaws.com\"}}],\"Version\":\"2012-10-17\"}",
+            "create_date": "2026-12-25T04:28:05Z",
+            "description": "",
+            "force_detach_policies": false,
+            "id": "iamrole_james",
+            "inline_policy": [],
+            "managed_policy_arns": [],
+            "max_session_duration": 3600,
+            "name": "iamrole_james",
+            "name_prefix": "",
+            "path": "/",
+            "permissions_boundary": "",
+            "tags": {
+              "Name": "iamrole_james"
+            },
+            "tags_all": {
+              "Name": "iamrole_james"
+            },
+            "unique_id": "AROAQAAAAAAAJDUFZBRMO"
+          },
+          "sensitive_attributes": [],
+          "private": "bnVsbA=="
+        }
+      ]
+    }
+  ],
+  "check_results": null
+}
